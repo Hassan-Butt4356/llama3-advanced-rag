@@ -1,0 +1,25 @@
+# ─── Core LlamaIndex ──────────────────────────────────────────────────────────
+llama-index-core>=0.10.0
+llama-index-llms-ollama>=0.1.0
+llama-index-embeddings-ollama>=0.1.0
+llama-index-vector-stores-chroma>=0.1.0
+llama-index-readers-file>=0.1.0         # PDFReader, PandasCSVReader, PandasExcelReader
+
+# ─── Vector Store ─────────────────────────────────────────────────────────────
+chromadb>=0.4.0
+
+# ─── File Parsing ─────────────────────────────────────────────────────────────
+pypdf>=3.0.0                             # PDF parsing backend
+pandas>=2.0.0                            # CSV / XLSX row processing
+openpyxl>=3.1.0                          # XLSX support for pandas
+xlrd>=2.0.0                              # XLS support for pandas
+
+# ─── Evaluation ───────────────────────────────────────────────────────────────
+# LlamaIndex evaluation modules are bundled in llama-index-core >= 0.10
+
+# ─── Notebook ─────────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+tqdm>=4.0.0
